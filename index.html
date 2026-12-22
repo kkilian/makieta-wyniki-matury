@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=486">
+<meta name="robots" content="noindex">
+<title>Wyniki ogólne</title>
+<style>
+  @font-face { font-family: Nunito; font-weight: 400; src: url(fonts/Nunito-Regular.ttf); }
+  @font-face { font-family: Nunito; font-weight: 600; src: url(fonts/Nunito-SemiBold.ttf); }
+  @font-face { font-family: Nunito; font-weight: 700; src: url(fonts/Nunito-Bold.ttf); }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 486px;
+    margin: 0 auto;
+    padding: 0 19px 0 20px;
+    background: #fff;
+    color: #565656;
+    font-family: Nunito, sans-serif;
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: #2e59ff; text-decoration: none; }
+
+  h1 { padding-top: 3px; font-size: 20px; line-height: 27px; font-weight: 400; color: #000; }
+
+  h2, h3 { font-size: 10px; line-height: 14px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; }
+  h2 { margin-top: 31px; color: #000; }
+  h3 { margin-top: 33px; }
+
+  ul { list-style: none; margin-top: 16.5px; }
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 65px;
+    margin-bottom: 16px;
+    padding: 0 15px;
+    border-radius: 10px;
+    background: #f8f8f8;
+  }
+
+  .name { display: block; padding-top: 2px; font-size: 18px; line-height: 25px; }
+  .type { display: block; font-size: 12px; line-height: 20px; }
+
+  .score { font-size: 16px; font-weight: 700; }
+  .passed { color: #19a900; }
+
+  .info { display: flex; align-items: center; height: 18px; padding-left: 5.5px; font-size: 11px; font-weight: 400; color: #2e59ff; }
+  .info svg { flex: none; width: 15px; height: 15px; margin-right: 9.5px; }
+</style>
+</head>
+<body>
+  <h1>Wyniki ogólne</h1>
+  <h2>Egzamin maturalny – maj 2024</h2>
+
+  <h3>Egzaminy obowiązkowe</h3>
+  <ul>
+    <li><div><span class="name">język angielski</span><span class="type">ustny</span></div><span class="score passed">00%</span></li>
+    <li><div><span class="name">język polski</span><span class="type">ustny</span></div><span class="score passed">00%</span></li>
+    <li><a href="#"><span class="name">matematyka</span><span class="type">pisemny, poziom podstawowy</span></a><span class="score passed">00%</span></li>
+    <li><a href="#"><span class="name">język angielski</span><span class="type">pisemny, poziom podstawowy</span></a><span class="score passed">00%</span></li>
+    <li><a href="#"><span class="name">język polski</span><span class="type">pisemny, poziom podstawowy</span></a><span class="score passed">00%</span></li>
+  </ul>
+  <p class="info"><svg viewBox="2 2 20 20" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>Po kliknięciu w nazwę egzaminu zobaczysz wyniki za poszczególne zadania</p>
+
+  <h3>Egzaminy dodatkowe</h3>
+  <ul>
+    <li><a href="#"><span class="name">fizyka</span><span class="type">pisemny, poziom rozszerzony</span></a><span class="score">00%</span></li>
+    <li><a href="#"><span class="name">język angielski</span><span class="type">pisemny, poziom rozszerzony</span></a><span class="score">00%</span></li>
+    <li><a href="#"><span class="name">matematyka</span><span class="type">pisemny, poziom rozszerzony</span></a><span class="score">00%</span></li>
+  </ul>
+  <p class="info"><svg viewBox="2 2 20 20" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>Po kliknięciu w nazwę egzaminu zobaczysz wyniki za poszczególne zadania</p>
+</body>
+</html>
